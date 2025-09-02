@@ -1,0 +1,22 @@
+{
+  "name": "mood-journal-ai-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "python Folder_Structure/Backend/Backend/app.py",
+    "test": "python -m pytest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "lite-server": "^2.6.1",
+    "mgx-cli": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

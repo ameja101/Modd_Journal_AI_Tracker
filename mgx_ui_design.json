@@ -1,0 +1,65 @@
+{
+  "app": {
+    "name": "Mood Journal",
+    "theme": "modern-dark",
+    "layout": "dashboard",
+    "primaryColor": "#6C63FF",
+    "secondaryColor": "#FF6584"
+  },
+  "pages": [
+    {
+      "name": "Login",
+      "components": [
+        {
+          "type": "form",
+          "title": "Login to Your Mood Journal",
+          "fields": [
+            {"label": "Email", "type": "email", "id": "email"},
+            {"label": "Password", "type": "password", "id": "password"}
+          ],
+          "submit": {
+            "text": "Login",
+            "action": "/login"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "components": [
+        {
+          "type": "card",
+          "title": "Today's Mood",
+          "content": "AI-powered sentiment analysis of your latest journal entry"
+        },
+        {
+          "type": "chart",
+          "chartType": "line",
+          "title": "Mood Trends Over Time",
+          "dataSource": "/api/mood-history"
+        },
+        {
+          "type": "button",
+          "label": "Add Journal Entry",
+          "action": "#openForm"
+        }
+      ]
+    },
+    {
+      "name": "Journal Entry Form",
+      "components": [
+        {
+          "type": "form",
+          "title": "How are you feeling today?",
+          "fields": [
+            {"label": "Journal Entry", "type": "textarea", "id": "journalEntry"}
+          ],
+          "submit": {
+            "text": "Analyze Mood",
+            "action": "/submit-entry"
+          }
+        }
+      ]
+    }
+  ]
+}

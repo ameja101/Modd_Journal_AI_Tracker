@@ -1,0 +1,22 @@
+mood-journal/
+│
+├── backend/
+│   ├── app.py
+│   ├── config.py
+│   ├── requirements.txt
+│   └── db_setup.sql
+│
+├── frontend/
+│   ├── index.html
+│   ├── styles.css
+│   └── script.js
+│
+├── integrations/
+│   ├── supabase_schema.sql
+│   └── mgx_ui_design.json
+│
+├── pitch_deck/
+│   └── pitch_deck.pptx
+│
+├── .env
+└── README.md
